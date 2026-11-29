@@ -1,0 +1,22 @@
+{
+  "name": "Outfit Planner",
+  "short_name": "Outfit",
+  "description": "La météo de ta journée, lieu par lieu, et ta garde-robe.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "share_target": {
+    "action": "/importer",
+    "method": "GET",
+    "params": { "title": "titre", "text": "texte", "url": "lien" }
+  }
+}
